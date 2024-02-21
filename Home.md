@@ -1,6 +1,6 @@
 Welcome to the RG35xx-P-RG35xx-H-Modification wiki!
 
-Instructions for use
+Content Introduction
 --------------------
 # 1. OS_Image
 
