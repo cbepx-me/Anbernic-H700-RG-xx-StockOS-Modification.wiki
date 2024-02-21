@@ -93,4 +93,9 @@ The themes comes from the internet. Please let me know if there is any infringem
 1. Unplug the TF 1 or TF 2 and insert it into the computer. Copy the entire APPS folder into the Roms folder of TF 1 or TF 2.
 2. Insert the TF and start it up. In the RA game, select APPS and find various themes to run.
 
+
+About download quota exceeded
+-----------------------------
+Go up a directory and download the folder. Google Drive will make a zip of this folder and allow you to download that instead.
+
 Enjoy it!
