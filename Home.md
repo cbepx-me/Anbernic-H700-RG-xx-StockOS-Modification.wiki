@@ -93,17 +93,6 @@ The themes comes from the internet. Please let me know if there is any infringem
 1. Unplug the TF 1 or TF 2 and insert it into the computer. Copy the entire APPS folder into the Roms folder of TF 1 or TF 2.
 2. Insert the TF and start it up. In the RA game, select APPS and find various themes to run.
 
-Development Plan
-----------------
-1. Add LED control function script √ 
-2. Add Backup and restore system data function script √ 
-3. Add change  retroarch hotkey enable key function script √ 
-4. Fix the issue of "QUICK_SHUTDOWN" √ 
-5. Fix installation errors in the previous version √ 
-6. Add Custom themes √ 
-7. Add Install SSH √ 
-8. Add Install mpv √ 
-9. ...
 
 About download quota exceeded
 -----------------------------
