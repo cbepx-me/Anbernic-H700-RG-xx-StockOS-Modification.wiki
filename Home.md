@@ -93,6 +93,7 @@ After completing the customization, please copy the "Theme-TCT. sh", "Theme-TCT"
 
 The themes comes from the internet. Please let me know if there is any infringement.
 
+1. Download the compressed file and extract it to obtain the APPS folder
 1. Unplug the TF 1 or TF 2 and insert it into the computer. Copy the entire APPS folder into the Roms folder of TF 1 or TF 2.
 1. Insert the TF and start it up. In the RA game, select APPS and find various themes to run.
 
