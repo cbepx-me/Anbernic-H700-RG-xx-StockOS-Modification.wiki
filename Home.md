@@ -39,14 +39,14 @@ This lossless upgrade patch is based on the official released new version of the
 
 ### File and folder description：
 
-`Theme-TCT.sh` - Theme installation script
+`Theme-Original2.sh` - Theme installation script
 
 This file is the theme installation script, which is used to install the theme.
 Important reminder: To ensure successful installation of the theme, the content of the file should not be changed. 
 The file name can be changed freely, but it must be consistent with the theme resource folder name! Stay consistent! Stay consistent!
 For example, the theme installation script file name is "Theme-ABC. sh", and the theme resource folder name is "Theme-ABC" (pay attention to capitalization).
 
-`Theme-TCT` - Theme Resource Folder
+`Theme-Original2` - Theme Resource Folder
 
 Contains all resource files corresponding to the theme, and the folder name can be modified freely, but it must be consistent with the theme installation script file name! Stay consistent! Stay consistent!
 
@@ -102,7 +102,8 @@ Important note: The image file name must be exactly the same as the theme instal
 
 ## Installation method:
 
-After completing the customization, please copy the "Theme-TCT. sh", "Theme-TCT", and "Imgs" script files and two folders together to the "Roms/APPS" folder in the game partition of Card 1 or Card 2. After booting up, enter "RA Games - APPS" to see the "Theme-TCT" function. After running, complete the theme installation.
+After completing the customization, please copy the "Theme-Original2.sh", "Theme-Original2", and "Imgs" script files and two folders together to the "Roms/APPS" folder in the game partition of Card 1 or Card 2. 
+After booting up, enter "RA Games - APPS" to see the "Theme-Original2" function. After running, complete the theme installation.
 
 # 4. Custom themes
 
