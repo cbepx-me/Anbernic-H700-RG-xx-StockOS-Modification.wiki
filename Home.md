@@ -55,19 +55,33 @@ Contains all resource files corresponding to the theme, and the folder name can 
 ### `res1` - The theme resource folder of the old version system UI
 
 `Boot`: The second screen logo image displayed when the host starts
+
 `Charge_ Mode`: Animated image displayed during shutdown and charging
+
 `Desktop_ Res`: Game hall interface material images (where the HDMI folder corresponds to the images displayed when connecting to an external TV, and the LCD folder corresponds to the images displayed on the host screen, the same below)
+
 `Game_ Menu`: Front end main interface material image
+
 `Game_ Overlay`: Picture of the border of some emulators in the game hall
+
 `Loading`: The logo image displayed during game loading and exiting
+
 `Retro`: RA game interface icon image
+
 `Setjoy`: Key setting image
+
 `Setkey`: Button setting image
+
 `Shutdown`: shutdown display image and warning image when low battery
+
 `Sound`: Key sound effect file
+
 `Test`: Key test material image
+
 `Theme`: Front end main interface icon image
+
 `Wallpapers`: Front end background image
+
 `WiFi`: WiFi prompt material image
 
 ### `res2` - The theme resource folder of the new version system UI
