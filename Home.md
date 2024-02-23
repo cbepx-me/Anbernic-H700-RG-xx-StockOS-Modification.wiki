@@ -87,6 +87,7 @@ Contains all resource files corresponding to the theme, and the folder name can 
 ### `res2` - The theme resource folder of the new version system UI
 
 `desktop_res`: TF card selection interface image resources
+
 `theme`: Front end main interface icon image
 
 ## Important reminder:
