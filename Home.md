@@ -50,7 +50,7 @@ For example, the theme installation script file name is "Theme-ABC. sh", and the
 
 Contains all resource files corresponding to the theme, and the folder name can be modified freely, but it must be consistent with the theme installation script file name! Stay consistent! Stay consistent!
 
-## Internal folder description:
+### Internal folder description:
 
 ### `res1` - The theme resource folder of the old version system UI
 
