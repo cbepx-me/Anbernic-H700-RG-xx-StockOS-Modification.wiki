@@ -1,5 +1,3 @@
-Development Plan
-================
 
 - Add NTP online automatic synchronization function for date, time, and time zone
 - Add SSH and NTP switch functions (Default Off)
