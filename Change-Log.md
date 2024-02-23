@@ -1,5 +1,4 @@
-Change Log
-==========
+
 # v1.2
 - Add ssh feature: root/root
 - Add mpv playback function (No executable method has been provided yet)
