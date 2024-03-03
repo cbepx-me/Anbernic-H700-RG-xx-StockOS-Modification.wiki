@@ -40,7 +40,7 @@ This function can automatically adapt bezel (overlay) to the game based on setti
 #### Usage
 * Bezels-OFF (Default) - automatically disable the bezel function of retroarch before running the game every time
 * Bezels-MANUAL - Fully manual bezel setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur
-* Bezels-AUTO - Fully automatic border adaptation based on simulator type and game name (game name only suitable for arcade)
+* Bezels-AUTO - Fully automatic bezel adaptation based on simulator type and game name (game name only suitable for arcade)
 
 #### Bezel Customization File Description
 In the root directory of the ROMS partition of TF 1, under the directory `anbernic/bezels`, corresponding to the sub folder of the emulator name (under Roms directory):
@@ -120,7 +120,7 @@ This function is one-time and returns to normal after shutdown and restart
 ***
 ### 8. Quick_Shutdown
 #### Description
-This function can change the effect of short pressing the power button, and the host will no longer sleep, but will quickly shut down. If you are playing a game before shutting down, the game status will be automatically saved and will be automatically restored to the game status before shutting down on the next boot, which is very suitable to replace the originally unsatisfactory sleep function.
+This function can change the effect of short pressing the power button, and the host will no longer sleep, but will quickly shut down. If you are playing a game before shutting down, the game status will be automatically saved and will be automatically restored to the game status before shutting down on the next boot, which is very suitable to replace the originally unsatisfactory sleep function
 #### Tip
 * This function is only valid in the retroarch simulator and front-end interface
 * Third party emulators do not support game save state and still use sleep mode
@@ -128,5 +128,21 @@ This function can change the effect of short pressing the power button, and the 
 #### Usage
 Quick_Shutdown-OFF (Default) - Disable Quick Shutdown
 Quick_Shutdown-ON - Enable Quick Shutdown
+
+***
+### 9. Reset_APPS
+#### Description
+Reinstall the default scripts in the APPS feature and restore the default settings for each feature to solve various error problems that may occur in the system
+#### Tip
+After running, the data files corresponding to the APPS function will be reinstalled, which takes a long time. After completion, the system will automatically restart. Please be patient and wait
+
+***
+### 10. Shaders
+#### Description
+This function can automatically adapt shader to the game based on settings
+#### Usage
+* Shaders-OFF (Default) - automatically disable the Shaders function of retroarch before running the game every time
+* Shaders-MANUAL - Fully manual Shaders setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur
+* Shaders-AUTO - Fully automatic Shaders adaptation based on simulator type
 
 ***
