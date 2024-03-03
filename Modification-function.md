@@ -71,3 +71,12 @@ The following parameters take effect when grh'ratio=custom
 Description of border function settings:
 * Border automatic configuration - turned off - requires manual opening, closing, and setting of borders when running the game
 * Border automatic configuration - fully automatic - fully automatic adaptation to preset borders when running the game
+***
+### 4. Change_RA_Hotkey
+#### Description
+The shortcut key used to modify retroarch activates the hotkey. You can choose whether to use the `F` button or the `SELECT` button. 
+#### Note that this function is only valid on the RG35xx H model
+
+#### Usage
+* Change_RA_Hotkey-F - Using the `F` button as a shortcut to activate hotkeys
+* Change_RA_Hotkey-SELECT - Using the `SELECT` button as a shortcut to activate hotkeys
