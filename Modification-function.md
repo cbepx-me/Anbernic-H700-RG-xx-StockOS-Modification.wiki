@@ -94,5 +94,17 @@ The function of automatically setting time zones and synchronizing dates and tim
 * Automatic time setting may trigger the system's timed screen lock function, causing the machine to black out and enter sleep mode. Press the power button to wake up
 * Due to the mechanism of displaying the refresh time on the front-end, the displayed time on the front-end may not change immediately after the time is automatically set. Simply run a game or APPS script and exit to refresh the time
 #### Usage
-Network_Time_Protocol-OFF (Default) - Disable the time zone, automatic date and time acquisition function can save power to a certain extent
-Network_Time_Protocol-ON - Enable the time zone, automatic date and time acquisition function
+* Network_Time_Protocol-OFF (Default) - Disable the time zone, automatic date and time acquisition function can save power to a certain extent
+* Network_Time_Protocol-ON - Enable the time zone, automatic date and time acquisition function
+
+***
+### 6. Night_Mode
+#### Description
+After opening, the brightness of the retroarch simulation game screen can be reduced, making it suitable for playing games at night or in dark environments. The principle is to automatically activate the Darken.fit video filter built-in in retroarch.
+#### Tip
+This feature will not reduce the brightness of the front-end and third-party independent simulators
+#### Usage
+* Night_Mode-OFF (Default) - Disable Night Mode
+* Night_Mode-ON- Enable Night Mode
+
+***
