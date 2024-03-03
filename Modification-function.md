@@ -116,3 +116,12 @@ This function is one-time and returns to normal after shutdown and restart
 #### Usage
 * Power_LED-Turn_OFF - Turn off the power light
 * Power_LED-Turn_ON- Turn on the power light
+
+***
+### 8. Quick_Shutdown
+#### Description
+This function can change the effect of short pressing the power button, and the host will no longer sleep, but will quickly shut down. If you are playing a game before shutting down, the game status will be automatically saved and will be automatically restored to the game status before shutting down on the next boot, which is very suitable to replace the originally unsatisfactory sleep function.
+#### Tip
+* This function is only valid in the retroarch simulator and front-end interface
+* Third party emulators do not support game save state and still use sleep mode
+* A very small number of emulators and games may experience incompatibility issues with this feature, resulting in failure to restore game state and even system crashes
