@@ -6,14 +6,18 @@
 * `APPS` folder supports running shell scripts, which can add additional features to the system
 
 ## Usage
-
+***
 ### 1. Arcade_Core_AUTO
 #### Description
 Arcade game core automatic testing function, at present, only arcade games are supported. If the current set core fails to run the game, it will automatically test whether other cores can run. Successful runs will be recorded, and the next time the game fails, the record will be automatically read and the successful core will be used to run the game
+
+Automatic adaptation of core record file location:
+* The `anbernic/autocores/ARCADE.csv` file located in ROMS partition of TF1
+
 #### Usage
 * Arcade_Core_AUTO-ON - Enable automatic testing
-* Arcade_Core_AUTO-OFF - Disable automatic testing
-
+* Arcade_Core_AUTO-OFF (Default) - Disable automatic testing
+***
 ### 2. Backup_System_Data & Restore_System_Data
 #### Description
 Important data files for backup and recovery of the system, content included:
@@ -28,3 +32,42 @@ Important data files for backup and recovery of the system, content included:
 
 Backup files:
 * The `anbernic/backup/system.dat` file located in ROMS partition of TF1
+***
+### 3. Bezels
+#### Description
+This function can automatically adapt bezel (overlay) to the game based on settings
+
+#### Usage
+* Bezels-OFF (Default) - automatically disable the bezel function of retroarch before running the game every time
+* Bezels-MANUAL - Fully manual bezel setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur
+* Bezels-AUTO - Fully automatic border adaptation based on simulator type and game name (game name only suitable for arcade)
+
+#### Bezel Customization File Description
+In the root directory of the ROMS partition of TF 1, under the directory `anbernic/bezels`, corresponding to the sub folder of the emulator name (under Roms directory):
+1. `default.cfg` - Bezel configuration parameter file, with internal parameters as follows
+
+The following default parameters do not need to be modified
+* overlays=1
+* overlay0_overlay=default.png (note: changing the file name requires corresponding to the actual border file)
+* overay0_full_screen=true
+* overay0_descs=0
+
+Explanation: The following are magic modification parameters that can be modified as needed
+* #grhparameter (0-disable 1-enable)
+* #grh'ratio (4/3, 16/9, 16/10, 16/15, 21/9, 1/1,2/1,3/2, 3/4, 4/1,9/16, 5/4, 6/5, 7/9, 8/3, 8/7, 19/12, 19/14, 30/17, 32/9, config, squarepixel, core, custom, full)
+* #grd_integratscale (0-disable, 1-enable)
+* grh_parameter=1 (whether to enable the magic modification parameter function, 0- off 1- on)
+* grh'ratio=custom (Screen scale setting, optional parameters can be found in the comments above, usually set to core, can be customized and set to custom)
+* grh_integerscale=0 (whether to enable integer scaling, 0- off 1- on)
+
+The following parameters take effect when grh'ratio=custom
+* grh_custom_viewport_width=512 (Custom screen width in pixels)
+* grh_custom_viewport_height=448 (Custom screen height in pixels)
+* grh_custom_viewport_x=64 (The offset distance of the screen relative to the left boundary, in pixels)
+* grh_custom_viewport_y=16 (The offset distance of the screen from the upper boundary, in pixels)
+
+2. `default.png` - Border image file, file name should be consistent with default.cfg
+
+Description of border function settings:
+* Border automatic configuration - turned off - requires manual opening, closing, and setting of borders when running the game
+* Border automatic configuration - fully automatic - fully automatic adaptation to preset borders when running the game
