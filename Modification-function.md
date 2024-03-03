@@ -108,3 +108,11 @@ This feature will not reduce the brightness of the front-end and third-party ind
 * Night_Mode-ON- Enable Night Mode
 
 ***
+### 7. Power_LED
+#### Description
+Turning on and off the host power light is perfect for nighttime use
+#### Tip
+This function is one-time and returns to normal after shutdown and restart
+#### Usage
+* Power_LED-Turn_OFF - Turn off the power light
+* Power_LED-Turn_ON- Turn on the power light
