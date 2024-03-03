@@ -1,5 +1,6 @@
 ## New Plan
 - Add vibration prompt for quick shutdown
+- Fix prioritize using tf2 to save files when modifying the backup function
 ***
 ## Realized
 - Add NTP online automatic synchronization function for date, time, and time zone√
