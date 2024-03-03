@@ -39,9 +39,9 @@ Backup files:
 This function can automatically adapt bezel (overlay) to the game based on settings
 
 #### Usage
-* Bezels-OFF (Default) - automatically disable the bezel function of retroarch before running the game every time. Currently in an disabled state, it will switch to a AUTO state after running
-* Bezels-MANUAL - Fully manual bezel setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur. Currently in an MANUAL state, it will switch to a disabled state after running
+* Bezels-OFF (Default) - Automatically disable the bezel function of retroarch before running the game every time. Currently in an OFF state, it will switch to a AUTO state after running
 * Bezels-AUTO - Fully automatic bezel adaptation based on simulator type and game name (game name only suitable for arcade). Currently in an AUTO state, it will switch to a MANUAL state after running
+* Bezels-MANUAL - Fully manual bezel setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur. Currently in an MANUAL state, it will switch to a OFF state after running
 
 #### Bezel Customization File Description
 In the root directory of the ROMS partition of TF 1, under the directory `anbernic/bezels`, corresponding to the sub folder of the emulator name (under Roms directory):
@@ -96,8 +96,8 @@ The function of automatically setting time zones and synchronizing dates and tim
 * Automatic time setting may trigger the system's timed screen lock function, causing the machine to black out and enter sleep mode. Press the power button to wake up
 * Due to the mechanism of displaying the refresh time on the front-end, the displayed time on the front-end may not change immediately after the time is automatically set. Simply run a game or APPS script and exit to refresh the time
 #### Usage
-* Network_Time_Protocol-OFF (Default) - Currently disable the time zone, automatic date and time acquisition function can save power to a certain extent
-* Network_Time_Protocol-ON - Currently enable the time zone, automatic date and time acquisition function
+* Network_Time_Protocol-OFF (Default) - At present, the time zone is disabled, and the automatic date and time networking timing function can save power to a certain extent. After running, it can be switched to enabled
+* Network_Time_Protocol-ON - At present, the time zone is enabled, and the automatic date and time networking timing function can save power to a certain extent. After running, it can be switched to disabled
 
 ***
 ### 6. Night_Mode
@@ -106,8 +106,8 @@ After opening, the brightness of the retroarch simulation game screen can be red
 #### Tip
 This feature will not reduce the brightness of the front-end and third-party independent simulators
 #### Usage
-* Night_Mode-OFF (Default) - Disable Night Mode
-* Night_Mode-ON - Enable Night Mode
+* Night_Mode-OFF (Default) - Currently, night mode is disabled and enabled after running
+* Night_Mode-ON - Currently, night mode is enabled and disabled after running
 
 ***
 ### 7. Power_LED
@@ -128,8 +128,8 @@ This function can change the effect of short pressing the power button, and the 
 * Third party emulators do not support game save state and still use sleep mode
 * A very small number of emulators and games may experience incompatibility issues with this feature, resulting in failure to restore game state or even freezing
 #### Usage
-Quick_Shutdown-OFF (Default) - Disable Quick Shutdown
-Quick_Shutdown-ON - Enable Quick Shutdown
+* Quick_Shutdown-OFF (Default) - The current quick shutdown setting is disabled, but it will switch to enabled after running
+* Quick_Shutdown-ON - The current quick shutdown setting is enabled, but it will switch to disabled after running
 
 ***
 ### 9. Reset_APPS
@@ -143,9 +143,9 @@ After running, the data files corresponding to the APPS function will be reinsta
 #### Description
 This function can automatically adapt shader to the game based on settings
 #### Usage
-* Shaders-OFF (Default) - automatically disable the Shaders function of retroarch before running the game every time
-* Shaders-MANUAL - Fully manual Shaders setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur
-* Shaders-AUTO - Fully automatic Shaders adaptation based on simulator type
+* Shaders-OFF (Default) - Currently, the shader is turned off, and the shader function will be automatically turned off every time the retroarch game is launched. After running, it will switch to AUTO mode
+* Shaders-AUTO - Currently, the shader is AUTO mode, fully automatic Shaders adaptation based on simulator type. After running, it will switch to MANUAL mode
+* Shaders-MANUAL - Currently, the shader is MANUAL mode, fully manual Shaders setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur. After running, it will switch to OFF mode
 
 ***
 ### 11. SSH_Server
