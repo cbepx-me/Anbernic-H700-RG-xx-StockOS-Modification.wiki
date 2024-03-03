@@ -75,8 +75,16 @@ Description of border function settings:
 ### 4. Change_RA_Hotkey
 #### Description
 The shortcut key used to modify retroarch activates the hotkey. You can choose whether to use the `F` button or the `SELECT` button. 
-#### Note that this function is only valid on the RG35xx H model
+#### _Note that this function is only valid on the RG35xx H model_
 
 #### Usage
 * Change_RA_Hotkey-F - Using the `F` button as a shortcut to activate hotkeys
 * Change_RA_Hotkey-SELECT - Using the `SELECT` button as a shortcut to activate hotkeys
+
+***
+### 5. Network_Time_Protocol
+#### Description
+The function of automatically setting time zones and synchronizing dates and times through networking
+* Time Zone - Automatically set the time zone of the external IP address obtained through networking
+* Date and Time - Automatically access the timing server after networking and set the date and time based on the time zone
+* Automatically set and save local time during startup and shutdown
