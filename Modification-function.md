@@ -161,3 +161,14 @@ Turn on or off the SSH server function of the host
 * SSH_Server-ON - After running, the SSH service will switch to disabled
 
 ***
+### 12. Varcade_Rotation
+#### Description
+Set whether the vertical arcade group game has automatic rotation enabled. After setting, the vertical arcade will be automatically set to rotate when starting the game. If the border function is also enabled, it will automatically adapt to the horizontal or vertical borders
+#### Tip
+* RG35xx Plus recommends disabling this feature and playing games in a normal way
+* RG35xx H recommends enabling this feature and playing games in a rotated manner
+#### Usage
+* Varcade_Rotation-OFF (Default) - After running, the Varcade Rotation will switch to enabled
+* Varcade_Rotation-ON - After running, the Varcade Rotation will switch to disabled
+
+***
