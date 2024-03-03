@@ -15,8 +15,9 @@ Automatic adaptation of core record file location:
 * The `anbernic/autocores/ARCADE.csv` file located in ROMS partition of TF1
 
 #### Usage
-* Arcade_Core_AUTO-ON - Enable automatic testing
-* Arcade_Core_AUTO-OFF (Default) - Disable automatic testing
+* Arcade_Core_AUTO-OFF (Default) - Currently in an disabled state, it will switch to a enabled state after running
+* Arcade_Core_AUTO-ON - Currently in an enabled state, it will switch to a disabled state after running
+
 ***
 ### 2. Backup_System_Data & Restore_System_Data
 #### Description
@@ -38,9 +39,9 @@ Backup files:
 This function can automatically adapt bezel (overlay) to the game based on settings
 
 #### Usage
-* Bezels-OFF (Default) - automatically disable the bezel function of retroarch before running the game every time
-* Bezels-MANUAL - Fully manual bezel setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur
-* Bezels-AUTO - Fully automatic bezel adaptation based on simulator type and game name (game name only suitable for arcade)
+* Bezels-OFF (Default) - automatically disable the bezel function of retroarch before running the game every time. Currently in an disabled state, it will switch to a AUTO state after running
+* Bezels-MANUAL - Fully manual bezel setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur. Currently in an MANUAL state, it will switch to a disabled state after running
+* Bezels-AUTO - Fully automatic bezel adaptation based on simulator type and game name (game name only suitable for arcade). Currently in an AUTO state, it will switch to a MANUAL state after running
 
 #### Bezel Customization File Description
 In the root directory of the ROMS partition of TF 1, under the directory `anbernic/bezels`, corresponding to the sub folder of the emulator name (under Roms directory):
@@ -71,6 +72,7 @@ The following parameters take effect when grh'ratio=custom
 Description of border function settings:
 * Border automatic configuration - turned off - requires manual opening, closing, and setting of borders when running the game
 * Border automatic configuration - fully automatic - fully automatic adaptation to preset borders when running the game
+
 ***
 ### 4. Change_RA_Hotkey
 #### Description
@@ -78,8 +80,8 @@ The shortcut key used to modify retroarch activates the hotkey. You can choose w
 #### _Note that this function is only valid on the RG35xx H model_
 
 #### Usage
-* Change_RA_Hotkey-F (Default) - Using the `F` button as a shortcut to activate hotkeys
-* Change_RA_Hotkey-SELECT - Using the `SELECT` button as a shortcut to activate hotkeys
+* Change_RA_Hotkey-F (Default) - Currently using the `SELECT` button as a shortcut to activate hotkeys, after running, it will switch to using the `F` button as a shortcut to activate hotkeys
+* Change_RA_Hotkey-SELECT -  Currently using the `F` button as a shortcut to activate hotkeys, after running, it will switch to using the `SELECT` button as a shortcut to activate hotkeys
 
 ***
 ### 5. Network_Time_Protocol
@@ -94,8 +96,8 @@ The function of automatically setting time zones and synchronizing dates and tim
 * Automatic time setting may trigger the system's timed screen lock function, causing the machine to black out and enter sleep mode. Press the power button to wake up
 * Due to the mechanism of displaying the refresh time on the front-end, the displayed time on the front-end may not change immediately after the time is automatically set. Simply run a game or APPS script and exit to refresh the time
 #### Usage
-* Network_Time_Protocol-OFF (Default) - Disable the time zone, automatic date and time acquisition function can save power to a certain extent
-* Network_Time_Protocol-ON - Enable the time zone, automatic date and time acquisition function
+* Network_Time_Protocol-OFF (Default) - Currently disable the time zone, automatic date and time acquisition function can save power to a certain extent
+* Network_Time_Protocol-ON - Currently enable the time zone, automatic date and time acquisition function
 
 ***
 ### 6. Night_Mode
@@ -144,5 +146,18 @@ This function can automatically adapt shader to the game based on settings
 * Shaders-OFF (Default) - automatically disable the Shaders function of retroarch before running the game every time
 * Shaders-MANUAL - Fully manual Shaders setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur
 * Shaders-AUTO - Fully automatic Shaders adaptation based on simulator type
+
+***
+### 11. SSH_Server
+#### Description
+Turn on or off the SSH server function of the host
+#### Tip
+* Need to connect to the internet through WiFi
+* The default access port is: 22
+* User name: root
+* Password: root
+#### Usage
+* SSH_Server-OFF (Default) - After running, the SSH service will switch to enabled
+* SSH_Server-ON - After running, the SSH service will switch to disabled
 
 ***
