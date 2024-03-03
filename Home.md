@@ -9,7 +9,11 @@
 * Supports TF cards with a capacity of 16GB or more. 
 * Excluding games, you need to copy and add games yourself.
 
-## Installation instructions
+## Description
+* Used to create a brand new system for TF1
+* After flashing, all the original data of TF1 will be lost. Please make a backup in advance
+
+## Usage
 1. After downloading the. 7z compressed file, you need to decompress and obtain the. img image file
 1. Burn the included .img to a MicroSD (>= 16GB) using your tool of choice (Rufus, Balena Etcher, dd, etc)
 1. After completing the card swiping, there is no need for any other operation. Please insert the card directly and start up. The first startup will automatically complete the expansion of the game partition, create directory, and install script files,During this period, it will automatically restart. Please be patient and wait for the operation to complete
@@ -18,8 +22,12 @@
 
 # 2. Update_Package
 
-## Function Description
+## Function
 This lossless upgrade patch is based on the official released new version of the system image production, adding some personal production functions, hich can upgrade the original official system without affecting the original game and game save (lossless upgrade).
+
+## Description
+* Support both Stock OS and Stock OS MOD system upgrades simultaneously
+* Require the system version before upgrading to be no less than 20231212
 
 ## Usage
 1. After downloading the patch pack, unzip it to obtain the "APPS" folder
