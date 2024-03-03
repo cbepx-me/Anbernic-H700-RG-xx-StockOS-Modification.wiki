@@ -105,7 +105,7 @@ After opening, the brightness of the retroarch simulation game screen can be red
 This feature will not reduce the brightness of the front-end and third-party independent simulators
 #### Usage
 * Night_Mode-OFF (Default) - Disable Night Mode
-* Night_Mode-ON- Enable Night Mode
+* Night_Mode-ON - Enable Night Mode
 
 ***
 ### 7. Power_LED
@@ -124,4 +124,9 @@ This function can change the effect of short pressing the power button, and the 
 #### Tip
 * This function is only valid in the retroarch simulator and front-end interface
 * Third party emulators do not support game save state and still use sleep mode
-* A very small number of emulators and games may experience incompatibility issues with this feature, resulting in failure to restore game state and even system crashes
+* A very small number of emulators and games may experience incompatibility issues with this feature, resulting in failure to restore game state or even freezing
+#### Usage
+Quick_Shutdown-OFF (Default) - Disable Quick Shutdown
+Quick_Shutdown-ON - Enable Quick Shutdown
+
+***
