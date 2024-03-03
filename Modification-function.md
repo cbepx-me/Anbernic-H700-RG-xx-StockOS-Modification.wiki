@@ -78,7 +78,7 @@ The shortcut key used to modify retroarch activates the hotkey. You can choose w
 #### _Note that this function is only valid on the RG35xx H model_
 
 #### Usage
-* Change_RA_Hotkey-F - Using the `F` button as a shortcut to activate hotkeys
+* Change_RA_Hotkey-F (Default) - Using the `F` button as a shortcut to activate hotkeys
 * Change_RA_Hotkey-SELECT - Using the `SELECT` button as a shortcut to activate hotkeys
 
 ***
@@ -88,3 +88,11 @@ The function of automatically setting time zones and synchronizing dates and tim
 * Time Zone - Automatically set the time zone of the external IP address obtained through networking
 * Date and Time - Automatically access the timing server after networking and set the date and time based on the time zone
 * Automatically set and save local time during startup and shutdown
+#### Tip
+* Need to connect to the internet through WiFi and obtain the correct external network address
+* Due to the randomness of IP addresses provided by network service providers, there may be deviations between the obtained time zone and the actual situation
+* Automatic time setting may trigger the system's timed screen lock function, causing the machine to black out and enter sleep mode. Press the power button to wake up
+* Due to the mechanism of displaying the refresh time on the front-end, the displayed time on the front-end may not change immediately after the time is automatically set. Simply run a game or APPS script and exit to refresh the time
+#### Usage
+Network_Time_Protocol-OFF (Default) - Disable the time zone, automatic date and time acquisition function can save power to a certain extent
+Network_Time_Protocol-ON - Enable the time zone, automatic date and time acquisition function
