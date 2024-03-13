@@ -126,7 +126,7 @@ The themes comes from the internet. Please let me know if there is any infringem
 Third party ported games.
 
 ## Usage
-1. Extract the `. zip` file to obtain the `PORTS` folder
+1. Extract the `.zip` file to obtain the `PORTS` folder
 1. Copy the `PORTS` folder to the `Roms` folder of TF1 or TF2
 1. After booting up, enter the corresponding TF card's `APPS` and run the corresponding game startup file
 
