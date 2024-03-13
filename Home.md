@@ -121,4 +121,13 @@ The themes comes from the internet. Please let me know if there is any infringem
 1. Unplug the TF 1 or TF 2 and insert it into the computer. Copy the entire APPS folder into the Roms folder of TF 1 or TF 2.
 1. Insert the TF and start it up. In the RA game, select APPS and find various themes to run.
 
+# 5. PORTS
+
+Third party ported games.
+
+## Usage
+1. Extract the `. zip` file to obtain the `PORTS` folder
+1. Copy the `PORTS` folder to the `Roms` folder of TF1 or TF2
+1. After booting up, enter the corresponding TF card's `APPS` and run the corresponding game startup file
+
 Enjoy it!
