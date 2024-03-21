@@ -172,3 +172,11 @@ Set whether the vertical arcade group game has automatic rotation enabled. After
 * Varcade_Rotation-ON - After running, the Varcade Rotation will switch to disabled
 
 ***
+### 13. Random_Rom
+#### Description
+Don't you know what game to play? Let me help you choose! This feature will randomly select a game from TF 1 or TF 2 and run it
+#### Usage
+* Random_Rom-OFF (Default) - Indicates that the Random-Rom function is disabled and can be enabled after running
+* Random_Rom-ON - Indicates that the Random-Rom function is enabled and can be disabled after running
+
+***
