@@ -174,9 +174,29 @@ Set whether the vertical arcade group game has automatic rotation enabled. After
 ***
 ### 13. Random_Rom
 #### Description
-Don't you know what game to play? Let me help you choose! This feature will randomly select a game from TF 1 or TF 2 and run it
+Don't you know what game to play? Let me help you choose! This feature will randomly select a game from TF1 or TF2 and run it
 #### Usage
 * Random_Rom-OFF (Default) - Indicates that the Random-Rom function is disabled and can be enabled after running
 * Random_Rom-ON - Indicates that the Random-Rom function is enabled and can be disabled after running
+
+***
+### 14. Random_logo
+#### Description
+This feature supports randomly displaying the logo image of the first screen of startup
+#### Tip
+* The bootlogo image is saved in the `anbernic/bootlogo` folder of the TF1 Roms partition
+* There is no special restriction on image file names, and the total number should not exceed 10
+* The logo that automatically changes during this startup will be displayed on the next startup
+* Logo image requirements:
+1. Resolution: 640x480
+1. File format: bmp
+1. Color bit depth: 24 bits
+
+#### Special function
+If only one logo image is placed in the `anbernic/bootlogo` folder, it will be set as a fixed boot logo by default and automatically deleted
+
+#### Usage
+* Random_logo-OFF (Default) - Currently disabled Random_logo features, enable function after running
+* Random_logo-ON - Currently enabled Random_logo features, disabled function after running
 
 ***
