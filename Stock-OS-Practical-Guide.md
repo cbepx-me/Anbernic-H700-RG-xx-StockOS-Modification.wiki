@@ -1,4 +1,4 @@
-# "Expert" mode
+# `"Expert"` mode
 
 ## Tip:
 - Starting from RG35xx H 20240330, added "Expert mode" function (located in the App Center)
