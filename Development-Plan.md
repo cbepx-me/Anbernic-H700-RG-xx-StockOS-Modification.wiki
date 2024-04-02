@@ -1,6 +1,4 @@
 ## New Plan
-- Add vibration prompt for quick shutdown
-- Fix prioritize using tf2 to save files when modifying the backup function
 ***
 ## Realized
 - Add NTP online automatic synchronization function for date, time, and time zone√
@@ -12,3 +10,5 @@
 - Fix upgrade the program to be suitable for both new and old versions of the system to be used simultaneously√
 - Fix n64 settings to improve simulation performance√
 - Upgrades can also be performed under the same version (equivalent to reinstallation)√
+- Add vibration prompt for quick shutdown√
+- Fix prioritize using tf2 to save files when modifying the backup function√
