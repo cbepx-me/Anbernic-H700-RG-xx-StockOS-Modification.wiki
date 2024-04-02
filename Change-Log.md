@@ -1,4 +1,19 @@
 
+# v1.5
+- Adapt to the new stock os
+- Modify the Bezels-AUTO function script
+- Fixed issues in update script
+
+# v1.4
+- Add "Random Rom" function
+- Add "Random Logo" function
+- Add prboom core
+- Add vibration prompt for "Quick Shutdown"
+- Prioritize using tf2 to save files when modifying Backup and Restore functions
+- Modify the default settings for bezels and shader to MANUAL
+- Modify SSH and NTP installation scripts
+- Remove duplicate settings from SSH installation files
+
 # v1.3 - fix1
 - Fix the issue of game crashes in the previous version of Retroarch
 - Fix the issue with activating the soft keyboard in DOS simulator L2
