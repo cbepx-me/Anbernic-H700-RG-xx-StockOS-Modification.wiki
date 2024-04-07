@@ -1,7 +1,7 @@
 # `"Expert"` mode
 
 ## Tip:
-- Starting from RG35xx H 20240330, added "Expert mode" function (located in the App Center)
+- Starting from RG35xx H 20240330 and RG35xx PLUS 20240401, added "Expert mode" function (located in the App Center)
 - This tutorial takes adding the "Sega 32X" emulator as an example.
 
 ## 1. Things that need to be prepared in advance
