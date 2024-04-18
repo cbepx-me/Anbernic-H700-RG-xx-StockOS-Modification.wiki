@@ -12,3 +12,15 @@
 - Upgrades can also be performed under the same version (equivalent to reinstallation)√
 - Add vibration prompt for quick shutdown√
 - Fix prioritize using tf2 to save files when modifying the backup function√
+
+***
+- Add support for RG28xx
+- Add default L2 key as activation shortcut for continuous sending
+- Add "Show Info" function to view system version and other information
+- Add "Move APPS" feature
+- Modify the "Random" function to support all games, collections, history and individual simulators
+- Modify the "Random-bootlogo" to automatically restore the default startup logo when it is closed
+- Modify the installation program and streamline the installation package volume
+- Modify, complete, and merge partial masks
+- Modify the sound effects of the default theme
+- Fix mask display issue during HDMI output
