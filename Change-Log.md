@@ -1,5 +1,5 @@
 
-#v1.6
+# v1.6
 - Add support for RG28xx
 - Add default L2 key as activation shortcut for continuous sending
 - Add "Show Info" function to view system version and other information
