@@ -1,4 +1,17 @@
 
+#v1.6
+- Add support for RG28xx
+- Add default L2 key as activation shortcut for continuous sending
+- Add "Show Info" function to view system version and other information
+- Add "Move APPS" feature
+- Modify the "Random" function to support all games, collections, history and individual simulators
+- Modify the "Random-bootlogo" to automatically restore the default startup logo when it is closed
+- Modify the installation program and streamline the installation package volume
+- Modify, complete, and merge partial masks
+- Modify the sound effects of the default theme
+- Fix mask display issue during HDMI output
+- Other minor adjustments
+
 # v1.5
 - Adapt to the new stock os
 - Modify the Bezels-AUTO function script
