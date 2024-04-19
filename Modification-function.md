@@ -172,15 +172,21 @@ Set whether the vertical arcade group game has automatic rotation enabled. After
 * Varcade_Rotation-ON - After running, the Varcade Rotation will switch to disabled
 
 ***
-### 13. Random_Rom
+### 13. Random
 #### Description
-Don't you know what game to play? Let me help you choose! This feature will randomly select a game from TF1 or TF2 and run it
+Don't you know what game to play? Let me help you choose! This feature will randomly select a game from TF1 or TF2 and run it.
+#### Tip
+Some games may not be able to run.
+
 #### Usage
-* Random_Rom-OFF (Default) - Indicates that the Random-Rom function is disabled and can be enabled after running
-* Random_Rom-ON - Indicates that the Random-Rom function is enabled and can be disabled after running
+* Random1-All - Randomly select a game from the entire game library and run it
+* Random2-Favorite - Randomly select a game from the Favorite and run it
+* Random3-History - Randomly select a game from the Historyand run it
+* Random5-Create_flag - Add a "-Random-" flag to the emulator game list that supports random games to randomly select and run a game in the corresponding emulator list
+* Random5-Delete_flag - Clear the "-Random-" flag added to the list of emulator games that support random games
 
 ***
-### 14. Random_logo
+### 14. Random4-bootlogo
 #### Description
 This feature supports randomly displaying the logo image of the first screen of startup
 #### Tip
@@ -196,7 +202,7 @@ This feature supports randomly displaying the logo image of the first screen of 
 If only one logo image is placed in the `anbernic/bootlogo` folder, it will be set as a fixed boot logo by default and automatically deleted
 
 #### Usage
-* Random_logo-OFF (Default) - Currently disabled Random_logo features, enable function after running
-* Random_logo-ON - Currently enabled Random_logo features, disabled function after running
+* Random4-bootlogo-OFF (Default) - Currently disabled Random_logo features, enable function after running
+* Random4-bootlogo-ON - Currently enabled Random_logo features, disabled function after running, restore bootlogo to default anbernic picture
 
 ***
