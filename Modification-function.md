@@ -206,3 +206,21 @@ If only one logo image is placed in the `anbernic/bootlogo` folder, it will be s
 * Random4-bootlogo-ON - Currently enabled Random_logo features, disabled function after running, restore bootlogo to default anbernic picture
 
 ***
+### 15. Show_Info
+#### Description
+Display system date, model, OS version, modified version, storage space and other related information
+
+#### Usage
+* Show_info - After running, the relevant system information will be displayed on the screen for about 9 seconds and then disappear
+
+***
+### 16. Move_APPS
+#### Description
+Move the APPS functionality in TF 1 to TF 2, or vice versa
+#### Tip
+* Before removing TF 2, please confirm that APPS is located in TF 1, otherwise the APPS function will disappear. Reinserting TF 2 can restore it.
+
+#### Usage
+* Move_APPS - After running, APPS will automatically move between TF1 and TF2
+
+***
