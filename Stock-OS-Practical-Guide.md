@@ -52,4 +52,3 @@ After completing the above steps, you can insert the card and start up. On the m
 - These two folders are not mandatory to exist
 
 ***
-# `"Expert"` mode
