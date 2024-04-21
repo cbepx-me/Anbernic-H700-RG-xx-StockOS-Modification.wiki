@@ -15,7 +15,7 @@
 
 ## 2. Example of "launch. sh"
 
-[launch.sh](https://drive.google.com/file/d/1IyGNihM_d70gb4uUsWMee5LKLsyz5lg2/view?usp=drive_link)
+[launch.sh](https://drive.google.com/file/d/1IyGNihM_d70gb4uUsWMee5LKLsyz5lg2/view?usp=sharing)
 
 ### Explanation:
 Normally, only the "RA-CORE" parameter in the example needs to be modified, which corresponds to the core file name of the emulator. Note that in the example, the file is saved in the same folder as "launch. sh" by default
