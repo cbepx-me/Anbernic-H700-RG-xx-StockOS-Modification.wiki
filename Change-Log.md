@@ -1,3 +1,5 @@
+# v1.6 - fix
+- Fixed the problem of e-book crash after installation of upgrade package
 
 # v1.6
 - Add default L2 key as activation shortcut for continuous sending
