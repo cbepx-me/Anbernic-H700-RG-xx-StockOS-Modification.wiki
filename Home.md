@@ -23,7 +23,7 @@
 # 2. Update_Package
 
 ## Function
-This lossless upgrade patch is based on the official released new version of the system image production, adding some personal production functions, hich can upgrade the original official system without affecting the original game and game save (lossless upgrade).
+This non-destructive upgrade patch is produced on the basis of the officially released new version of the system image. It adds some personally produced functions and can be used to upgrade the original official system or the modified system without affecting the original game and game archives. Upgrade (lossless upgrade).
 
 ## Description
 * Support both Stock OS and Stock OS MOD system upgrades simultaneously
