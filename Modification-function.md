@@ -137,7 +137,7 @@ Usage
 * Power_LED-Turn_ON- Turn on the power light
 
 ***
-## 8. Quick_Shutdown
+## 8. Quick_Shutdown_Set
 Description
 
 This function can change the effect of short pressing the power button, and the host will no longer sleep, but will quickly shut down. If you are playing a game before shutting down, the game status will be automatically saved and will be automatically restored to the game status before shutting down on the next boot, which is very suitable to replace the originally unsatisfactory sleep function
@@ -202,24 +202,22 @@ Usage
 * Varcade_Rotation-ON - After running, the Varcade Rotation will switch to disabled
 
 ***
-## 13. Random
+## 13. Random-All_Game & Random-Emulation
 Description
 
-Don't you know what game to play? Let me help you choose! This feature will randomly select a game from TF1 or TF2 and run it.
+Don't know what game to play? Let me help you choose!
 Tip
 
-Some games may not be able to run.
+* Random-All_Game: This function automatically picks a random game from TF1 or TF2 or Favorite or History and runs it.
+* Random-Emulation: This feature can create a flag called `-Random-` under the supported emulator. By running this flag, a game can be randomly run in the current emulator.
+* Some games may not be able to run.
 
 Usage
 
-* Random1-All - Randomly select a game from the entire game library and run it
-* Random2-Favorite - Randomly select a game from the Favorite and run it
-* Random3-History - Randomly select a game from the Historyand run it
-* Random5-Create_flag - Add a "-Random-" flag to the emulator game list that supports random games to randomly select and run a game in the corresponding emulator list
-* Random5-Delete_flag - Clear the "-Random-" flag added to the list of emulator games that support random games
+* After running, just follow the on-screen instructions.
 
 ***
-## 14. Random4-bootlogo
+## 14. Random-bootlogo
 Description
 
 This feature supports randomly displaying the logo image of the first screen of startup
@@ -243,14 +241,15 @@ Usage
 * Random4-bootlogo-ON - Currently enabled Random_logo features, disabled function after running, restore bootlogo to default anbernic picture
 
 ***
-## 15. Show_Info
+## 15. Show_MOD_info
 Description
 
 Display system date, model, OS version, modified version, storage space and other related information
 
 Usage
 
-* Show_info - After running, the relevant system information will be displayed on the screen for about 9 seconds and then disappear
+* After running, relevant system information will be displayed on the screen
+* Press A to switch display pages, press M/F to exit
 
 ***
 ## 16. RA_Turbo_Key
@@ -296,5 +295,48 @@ Usage
 
 * Enable to activate the viewing function
 * Disable to deactivate the viewing function
+
+***
+## 19. Backup_&_Restore_TF1_Save
+Description
+
+Backing up and restoring save game files on TF1.
+Tip
+
+* The backup file is saved in TF1: /anbernic/backup/savegame.dat or TF2: /anbernic/backup/savegame.dat.
+* The location of backup and restore files is based on TF2 first. If TF2 does not exist, TF1 will be used first.
+* Please copy the backup file to another safe location as soon as possible after the backup.
+
+Usage
+
+* After running, there will be a backup and restore operation prompt, just follow the prompt to select the corresponding function.
+
+***
+## 20. Switch_font_size
+Description
+
+Can automatically switch between regular and large font sizes.
+Tip
+
+* This function only affects the text display on the front-end interface and will not affect the text size on the emulator interface.
+* After switching to large font, some files will be displayed beyond the preset boundaries.
+
+Usage
+
+* Automatically complete the switch after running.
+
+***
+## 21. Switch_font_size
+Description
+
+Can automatically switch between regular and large font sizes.
+Tip
+
+* This function only affects the text display on the front-end interface and will not affect the text size on the emulator interface.
+* After switching to large font, some files will be displayed beyond the preset boundaries.
+
+Usage
+
+* Automatically complete the switch after running.
 
 ***
