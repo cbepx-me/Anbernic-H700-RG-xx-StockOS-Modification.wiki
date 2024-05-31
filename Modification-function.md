@@ -1,4 +1,4 @@
-# `APPS`
+# `APPS` Functions
 
 Description
 * `APPS` is located within the `RA Game` group
@@ -269,5 +269,32 @@ Usage
 * After running abc, follow the on-screen instructions to long-press the burst shortcut key you want to set, wait for the indicator to point to the corresponding key, and then press START to save the setting and exit.
 * If you want to cancel the current settings, press and hold the SELECT key. After the indicator disappears, press the START key to save and exit.
 * Pressing the M/F key will not make any changes and exit.
+
+***
+## 17. Mirr._with_CLD_Lid
+Description
+
+Used to set whether the system enters standby mode when the RG35xx SP is connected to the HDMI output and the front cover is closed.
+Usage
+
+* When enabled, the system will not go to sleep even if the lid is closed when connected to HDMI output.
+* When disabled, the system will go into sleep mode when the lid is closed while the HDMI output is connected.
+
+***
+## 18. Real_Time_Game_Guide
+Description
+
+You can switch to the interface for querying game Guide during the game, and it will automatically return to the interruption point of the game after the game is finished.
+Tip
+
+* This feature only supports retroarch emulators.
+* You need to prepare a Guide file in .txt or .epub format in advance and place the file in the path where the game rom file is located. The strategy file name needs to be the same as the game rom file name.
+* In the game, hold down L2 + R2 and then press down on the dpad to activate the Guide view interface. Use the arrow keys to view the corresponding Guide.
+* After the game is finished, press the M/F key to return to the point where the game was interrupted and continue.
+
+Usage
+
+* Enable to activate the viewing function
+* Disable to deactivate the viewing function
 
 ***
