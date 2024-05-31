@@ -340,3 +340,40 @@ Usage
 * Follow the on-screen instructions after running.
 
 ***
+## 22. Theme_Manager
+Description
+
+Used to uniformly manage customized theme resources
+Requirements
+
+* This template needs to be used with the "Theme_Master" function in the StockOS MOD version produced by me.
+* To use the "Theme_Master" function, you need to upgrade to the MOD v2.3 or above.
+
+Instructions
+
+1. The theme template is a .zip compressed file, which needs to be decompressed and modified accordingly.
+
+.zip contains file and folder descriptions:
+(1) bootlogo
+Saved in this folder is the logo image displayed on the first screen after booting. The format is a .bmp image with a 24-bit depth and a resolution of 640x480 pixels.
+The file name requirements must be 35xx.bmp and 28xx.bmp. Due to the 28xx screen rotation requirements, the corresponding 28xx.bmp image needs to be rotated in advance. Please pay attention when making it.
+Note that this folder is optional!
+
+(2) font
+This folder saves theme-specific font files. The extension is required to be .ttf. The file name can be arbitrary.
+Note: This folder is optional!
+
+(3) theme
+This folder saves the contents of the resource folders of the two styles, res1 and res2, corresponding to the theme. The theme can be modified accordingly according to the corresponding resources.
+Note: The unmodified resource files in this folder can be deleted without being retained!
+
+2. Preview image preview.png
+This file is a theme preview picture, which is a picture of the theme displayed when running as the "Theme Manager". The file format is a .png picture with a resolution of 640x480 pixels.
+Note: The file must exist and the file name cannot be modified at will, otherwise the "Theme Manager" will not be able to recognize and install the corresponding theme!
+
+3. Theme structure after packaging
+The name of the packaged .zip file can be arbitrary, and the name of the main folder where it is stored can also be arbitrary.
+
+![20240531225644](https://github.com/cbepx-me/RG35xx-P-RG35xx-H-Modification/assets/62635246/6c24f84d-9bfe-44a8-94b6-35b5b62dd7ec)
+
+***
