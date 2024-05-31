@@ -84,7 +84,7 @@ Description of border function settings:
 Description
 
 The shortcut key used to modify retroarch activates the hotkey. You can choose whether to use the `F` button or the `SELECT` button. 
-#### _Note that this function is only valid on the RG35xx H model_
+ _Note that this function is only valid on the RG35xx H model_
 
 Usage
 
