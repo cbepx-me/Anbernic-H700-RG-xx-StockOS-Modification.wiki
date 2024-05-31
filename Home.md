@@ -4,16 +4,19 @@
 
 # 1. OS_Image
 
-## Function
+Function
+
 * Based on stock os improvement, modify partition arrangement, and support automatic expansion of partitions. 
 * Supports TF cards with a capacity of 16GB or more. 
 * Excluding games, you need to copy and add games yourself.
 
-## Description
+Description
+
 * Used to create a brand new system for TF1
 * After flashing, all the original data of TF1 will be lost. Please make a backup in advance
 
-## Usage
+Usage
+
 1. After downloading the. 7z compressed file, you need to decompress and obtain the. img image file
 1. Burn the included .img to a MicroSD (>= 16GB) using your tool of choice (Rufus, Balena Etcher, dd, etc)
 1. After completing the card swiping, there is no need for any other operation. Please insert the card directly and start up. The first startup will automatically complete the expansion of the game partition, create directory, and install script files,During this period, it will automatically restart. Please be patient and wait for the operation to complete
@@ -22,14 +25,17 @@
 
 # 2. Update_Package
 
-## Function
+Function
+
 This non-destructive upgrade patch is produced on the basis of the officially released new version of the system image. It adds some personally produced functions and can be used to upgrade the original official system or the modified system without affecting the original game and game archives. Upgrade (lossless upgrade).
 
-## Description
+Description
+
 * Support both Stock OS and Stock OS MOD system upgrades simultaneously
 * Require the system version before upgrading to be no less than 20231212
 
-## Usage
+Usage
+
 1. After downloading the patch pack, unzip it to obtain the "APPS" folder
 1. Copy the "APPS" folder to the "Roms" folder in the TF 1 or TF 2 card game partition
 1. After booting up, enter "RA Game", find the corresponding "APPS" simulator, and run "RG35xxX_Upgrade_202xxxxx" inside it
@@ -38,14 +44,15 @@ This non-destructive upgrade patch is produced on the basis of the officially re
 
 # 3. Theme_Customization_Tool
 
-## function
+function
+
 * This template provides the necessary material resources for customized themes
 * Can serve as a template for customized themes
 * Can be used to restore the official default theme
 
-## Customized methods
+Customized methods
 
-### File and folder description
+File and folder description
 
 `Theme-Original2.sh` - Theme installation script
 
@@ -58,9 +65,9 @@ For example, the theme installation script file name is "Theme-ABC. sh", and the
 
 Contains all resource files corresponding to the theme, and the folder name can be modified freely, but it must be consistent with the theme installation script file name! Stay consistent! Stay consistent!
 
-### Internal folder description
+Internal folder description
 
-### `res1` - The theme resource folder of the old version system UI
+`res1` - The theme resource folder of the old version system UI
 
 `Boot`: The second screen logo image displayed when the host starts
 
@@ -92,13 +99,13 @@ Contains all resource files corresponding to the theme, and the folder name can 
 
 `WiFi`: WiFi prompt material image
 
-### `res2` - The theme resource folder of the new version system UI
+`res2` - The theme resource folder of the new version system UI
 
 `desktop_res`: TF card selection interface image resources
 
 `theme`: Front end main interface icon image
 
-## Important reminder
+Important reminder
 
 * When making modifications, please follow the file format, resolution, transparency effect, file name, and other parameters of the original material images to avoid display errors!
 * The main interface icon and background image contain ten resource folders numbered "0-9". After modification, please select the corresponding number in the host settings.
@@ -108,7 +115,7 @@ Contains all resource files corresponding to the theme, and the folder name can 
 There is only one PNG format image file in this folder, which is a preview image of the corresponding theme installation script. It can be used as a preview theme effect in the console game list.
 Important note: The image file name must be exactly the same as the theme installation script file name. For example, if the script file name is "Theme ABC. sh", the preview image file name should be "Theme ABC. png".
 
-## Installation method
+Installation method
 
 After completing the customization, please copy the "Theme-Original2.sh", "Theme-Original2", and "Imgs" script files and two folders together to the "Roms/APPS" folder in the game partition of Card 1 or Card 2. 
 After booting up, enter "RA Games - APPS" to see the "Theme-Original2" function. After running, complete the theme installation.
@@ -125,7 +132,8 @@ The themes comes from the internet. Please let me know if there is any infringem
 
 Third party ported games.
 
-## Usage
+Usage
+
 1. Extract the `.zip` file to obtain the `PORTS` folder
 1. Copy the `PORTS` folder to the `Roms` folder of TF1 or TF2
 1. After booting up, enter the corresponding TF card's `APPS` and run the corresponding game startup file
