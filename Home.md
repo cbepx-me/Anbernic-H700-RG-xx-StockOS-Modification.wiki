@@ -1,6 +1,6 @@
-# Welcome to the Rg35xx P & Rg35xx H Modification
+# Welcome to the Rg35xx P H SP 2024 & Rg28xx Modification
 
-## Content Introduction
+Content Introduction
 
 # 1. OS_Image
 
