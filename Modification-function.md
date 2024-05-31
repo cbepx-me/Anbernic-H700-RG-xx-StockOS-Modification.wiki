@@ -1,26 +1,29 @@
 # `APPS`
 
-## Description
+Description
 * `APPS` is located within the `RA Game` group
 * `APPS` folder is located in the `Roms` folder of the TF1 and TF ROMS partitions
 * `APPS` folder supports running shell scripts, which can add additional features to the system
 
-## Usage
+Usage
 ***
-### 1. Arcade_Core_AUTO
-#### Description
+## 1. Arcade_Core_AUTO
+Description
+
 Arcade game core automatic testing function, at present, only arcade games are supported. If the current set core fails to run the game, it will automatically test whether other cores can run. Successful runs will be recorded, and the next time the game fails, the record will be automatically read and the successful core will be used to run the game
 
 Automatic adaptation of core record file location:
 * The `anbernic/autocores/ARCADE.csv` file located in ROMS partition of TF1
 
-#### Usage
+Usage
+
 * Arcade_Core_AUTO-OFF (Default) - Currently in an disabled state, it will switch to a enabled state after running
 * Arcade_Core_AUTO-ON - Currently in an enabled state, it will switch to a disabled state after running
 
 ***
-### 2. Backup_System_Data & Restore_System_Data
-#### Description
+## 2. Backup_System_Data & Restore_System_Data
+Description
+
 Important data files for backup and recovery of the system, content included:
 * Retroarch related settings file (retroarch.cfg)
 * Drastic related settings file
@@ -34,16 +37,19 @@ Important data files for backup and recovery of the system, content included:
 Backup files:
 * The `anbernic/backup/system.dat` file located in ROMS partition of TF1
 ***
-### 3. Bezels
-#### Description
+## 3. Bezels
+Description
+
 This function can automatically adapt bezel (overlay) to the game based on settings
 
-#### Usage
+Usage
+
 * Bezels-OFF (Default) - Automatically disable the bezel function of retroarch before running the game every time. Currently in an OFF state, it will switch to a AUTO state after running
 * Bezels-AUTO - Fully automatic bezel adaptation based on simulator type and game name (game name only suitable for arcade). Currently in an AUTO state, it will switch to a MANUAL state after running
 * Bezels-MANUAL - Fully manual bezel setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur. Currently in an MANUAL state, it will switch to a OFF state after running
 
-#### Bezel Customization File Description
+Bezel Customization File Description
+
 In the root directory of the ROMS partition of TF 1, under the directory `anbernic/bezels`, corresponding to the sub folder of the emulator name (under Roms directory):
 1. `default.cfg` - Bezel configuration parameter file, with internal parameters as follows
 
@@ -74,111 +80,138 @@ Description of border function settings:
 * Border automatic configuration - fully automatic - fully automatic adaptation to preset borders when running the game
 
 ***
-### 4. Change_RA_Hotkey
-#### Description
+## 4. Change_RA_Hotkey
+Description
+
 The shortcut key used to modify retroarch activates the hotkey. You can choose whether to use the `F` button or the `SELECT` button. 
 #### _Note that this function is only valid on the RG35xx H model_
 
-#### Usage
+Usage
+
 * Change_RA_Hotkey-F (Default) - Currently using the `SELECT` button as a shortcut to activate hotkeys, after running, it will switch to using the `F` button as a shortcut to activate hotkeys
 * Change_RA_Hotkey-SELECT -  Currently using the `F` button as a shortcut to activate hotkeys, after running, it will switch to using the `SELECT` button as a shortcut to activate hotkeys
 
 ***
-### 5. Network_Time_Protocol
-#### Description
+## 5. Network_Time_Protocol
+Description
+
 The function of automatically setting time zones and synchronizing dates and times through networking
 * Time Zone - Automatically set the time zone of the external IP address obtained through networking
 * Date and Time - Automatically access the timing server after networking and set the date and time based on the time zone
 * Automatically set and save local time during startup and shutdown
-#### Tip
+Tip
+
 * Need to connect to the internet through WiFi and obtain the correct external network address
 * Due to the randomness of IP addresses provided by network service providers, there may be deviations between the obtained time zone and the actual situation
 * Automatic time setting may trigger the system's timed screen lock function, causing the machine to black out and enter sleep mode. Press the power button to wake up
 * Due to the mechanism of displaying the refresh time on the front-end, the displayed time on the front-end may not change immediately after the time is automatically set. Simply run a game or APPS script and exit to refresh the time
-#### Usage
+Usage
+
 * Network_Time_Protocol-OFF (Default) - At present, the time zone is disabled, and the automatic date and time networking timing function can save power to a certain extent. After running, it can be switched to enabled
 * Network_Time_Protocol-ON - At present, the time zone is enabled, and the automatic date and time networking timing function can save power to a certain extent. After running, it can be switched to disabled
 
 ***
-### 6. Night_Mode
-#### Description
+## 6. Night_Mode
+Description
+
 After opening, the brightness of the retroarch simulation game screen can be reduced, making it suitable for playing games at night or in dark environments. The principle is to automatically activate the Darken.fit video filter built-in in retroarch.
-#### Tip
+Tip
+
 This feature will not reduce the brightness of the front-end and third-party independent simulators
-#### Usage
+Usage
+
 * Night_Mode-OFF (Default) - Currently, night mode is disabled and enabled after running
 * Night_Mode-ON - Currently, night mode is enabled and disabled after running
 
 ***
-### 7. Power_LED
-#### Description
+## 7. Power_LED
+Description
+
 Turning on and off the host power light is perfect for nighttime use
-#### Tip
+Tip
+
 This function is one-time and returns to normal after shutdown and restart
-#### Usage
+Usage
+
 * Power_LED-Turn_OFF - Turn off the power light
 * Power_LED-Turn_ON- Turn on the power light
 
 ***
-### 8. Quick_Shutdown
-#### Description
+## 8. Quick_Shutdown
+Description
+
 This function can change the effect of short pressing the power button, and the host will no longer sleep, but will quickly shut down. If you are playing a game before shutting down, the game status will be automatically saved and will be automatically restored to the game status before shutting down on the next boot, which is very suitable to replace the originally unsatisfactory sleep function
-#### Tip
+Tip
+
 * This function is only valid in the retroarch simulator and front-end interface
 * Third party emulators do not support game save state and still use sleep mode
 * A very small number of emulators and games may experience incompatibility issues with this feature, resulting in failure to restore game state or even freezing
-#### Usage
+Usage
+
 * Quick_Shutdown-OFF (Default) - The current quick shutdown setting is disabled, but it will switch to enabled after running
 * Quick_Shutdown-ON - The current quick shutdown setting is enabled, but it will switch to disabled after running
 
 ***
-### 9. Reset_APPS
-#### Description
+## 9. Reset_APPS
+Description
+
 Reinstall the default scripts in the APPS feature and restore the default settings for each feature to solve various error problems that may occur in the system
-#### Tip
+Tip
+
 After running, the data files corresponding to the APPS function will be reinstalled, which takes a long time. After completion, the system will automatically restart. Please be patient and wait
 
 ***
-### 10. Shaders
-#### Description
+## 10. Shaders
+Description
+
 This function can automatically adapt shader to the game based on settings
-#### Usage
+Usage
+
 * Shaders-OFF (Default) - Currently, the shader is turned off, and the shader function will be automatically turned off every time the retroarch game is launched. After running, it will switch to AUTO mode
 * Shaders-AUTO - Currently, the shader is AUTO mode, fully automatic Shaders adaptation based on simulator type. After running, it will switch to MANUAL mode
 * Shaders-MANUAL - Currently, the shader is MANUAL mode, fully manual Shaders setting function, it is necessary to set up and save separate configuration files for each simulator separately, otherwise confusion may occur. After running, it will switch to OFF mode
 
 ***
-### 11. SSH_Server
-#### Description
+## 11. SSH_Server
+Description
+
 Turn on or off the SSH server function of the host
-#### Tip
+Tip
+
 * Need to connect to the internet through WiFi
 * The default access port is: 22
 * User name: root
 * Password: root
-#### Usage
+Usage
+
 * SSH_Server-OFF (Default) - After running, the SSH service will switch to enabled
 * SSH_Server-ON - After running, the SSH service will switch to disabled
 
 ***
-### 12. Varcade_Rotation
-#### Description
+## 12. Varcade_Rotation
+Description
+
 Set whether the vertical arcade group game has automatic rotation enabled. After setting, the vertical arcade will be automatically set to rotate when starting the game. If the border function is also enabled, it will automatically adapt to the horizontal or vertical borders
-#### Tip
+Tip
+
 * RG35xx Plus recommends disabling this feature and playing games in a normal way
 * RG35xx H recommends enabling this feature and playing games in a rotated manner
-#### Usage
+Usage
+
 * Varcade_Rotation-OFF (Default) - After running, the Varcade Rotation will switch to enabled
 * Varcade_Rotation-ON - After running, the Varcade Rotation will switch to disabled
 
 ***
-### 13. Random
-#### Description
+## 13. Random
+Description
+
 Don't you know what game to play? Let me help you choose! This feature will randomly select a game from TF1 or TF2 and run it.
-#### Tip
+Tip
+
 Some games may not be able to run.
 
-#### Usage
+Usage
+
 * Random1-All - Randomly select a game from the entire game library and run it
 * Random2-Favorite - Randomly select a game from the Favorite and run it
 * Random3-History - Randomly select a game from the Historyand run it
@@ -186,10 +219,12 @@ Some games may not be able to run.
 * Random5-Delete_flag - Clear the "-Random-" flag added to the list of emulator games that support random games
 
 ***
-### 14. Random4-bootlogo
-#### Description
+## 14. Random4-bootlogo
+Description
+
 This feature supports randomly displaying the logo image of the first screen of startup
-#### Tip
+Tip
+
 * The bootlogo image is saved in the `anbernic/bootlogo` folder of the TF1 Roms partition
 * There is no special restriction on image file names, and the total number should not exceed 10
 * The logo that automatically changes during this startup will be displayed on the next startup
@@ -198,29 +233,36 @@ This feature supports randomly displaying the logo image of the first screen of 
 1. File format: bmp
 1. Color bit depth: 24 bits
 
-#### Special function
+Special function
+
 If only one logo image is placed in the `anbernic/bootlogo` folder, it will be set as a fixed boot logo by default and automatically deleted
 
-#### Usage
+Usage
+
 * Random4-bootlogo-OFF (Default) - Currently disabled Random_logo features, enable function after running
 * Random4-bootlogo-ON - Currently enabled Random_logo features, disabled function after running, restore bootlogo to default anbernic picture
 
 ***
-### 15. Show_Info
-#### Description
+## 15. Show_Info
+Description
+
 Display system date, model, OS version, modified version, storage space and other related information
 
-#### Usage
+Usage
+
 * Show_info - After running, the relevant system information will be displayed on the screen for about 9 seconds and then disappear
 
 ***
-### 16. Move_APPS
-#### Description
+## 16. Move_APPS
+Description
+
 Move the APPS functionality in TF 1 to TF 2, or vice versa
-#### Tip
+Tip
+
 * Before removing TF 2, please confirm that APPS is located in TF 1, otherwise the APPS function will disappear. Reinserting TF 2 can restore it.
 
-#### Usage
+Usage
+
 * Move_APPS - After running, APPS will automatically move between TF1 and TF2
 
 ***
