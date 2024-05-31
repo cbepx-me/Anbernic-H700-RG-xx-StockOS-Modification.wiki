@@ -326,17 +326,17 @@ Usage
 * Automatically complete the switch after running.
 
 ***
-## 21. Switch_font_size
+## 21. RA_Combination_keys
 Description
 
-Can automatically switch between regular and large font sizes.
+Which can use L1 or R1 as the combination function of A+B or A+Y.
 Tip
 
-* This function only affects the text display on the front-end interface and will not affect the text size on the emulator interface.
-* After switching to large font, some files will be displayed beyond the preset boundaries.
+* A+B: Pressing L1 or R1 is equivalent to pressing the A and B keys at the same time, which is suitable for arcade games that require the A+B key combination.
+* A+Y: Pressing L1 or R1 is equivalent to pressing the A and Y keys at the same time, which is suitable for arcade games that require the A+Y key combination.
 
 Usage
 
-* Automatically complete the switch after running.
+* Follow the on-screen instructions after running.
 
 ***
