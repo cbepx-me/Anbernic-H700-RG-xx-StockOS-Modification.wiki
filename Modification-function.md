@@ -253,16 +253,21 @@ Usage
 * Show_info - After running, the relevant system information will be displayed on the screen for about 9 seconds and then disappear
 
 ***
-## 16. Move_APPS
+## 16. RA_Turbo_Key
 Description
 
-Move the APPS functionality in TF 1 to TF 2, or vice versa
+Set retroarch Turbo activation hotkey
 Tip
 
-* Before removing TF 2, please confirm that APPS is located in TF 1, otherwise the APPS function will disappear. Reinserting TF 2 can restore it.
+How to use the shortcut key to activate Turbo
+* For example, if R2 is set as a shortcut key, when you need to use the B key to fire continuously in the game, first hold down the B key and press the R2 key to enable the automatic firing of the B key.
+* When the B key is set as the activation key, pressing the B key in the game will automatically turn on the B key burst.
+* This feature is only supported by the retroarch emulator
 
 Usage
 
-* Move_APPS - After running, APPS will automatically move between TF1 and TF2
+* After running abc, follow the on-screen instructions to long-press the burst shortcut key you want to set, wait for the indicator to point to the corresponding key, and then press START to save the setting and exit.
+* If you want to cancel the current settings, press and hold the SELECT key. After the indicator disappears, press the START key to save and exit.
+* Pressing the M/F key will not make any changes and exit.
 
 ***
