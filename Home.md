@@ -1,4 +1,6 @@
-# Welcome to the RG35xx P H SP 2024 & RG28xx & RG40XX H V Stock OS Modification
+# Welcome to the RG35xx P/H/SP/2024 & RG28xx & RG40XX H/V Stock OS Modification
+
+Edit date: 20240916
 
 Content Introduction
 
