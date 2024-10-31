@@ -21,7 +21,7 @@ Usage
 
 1. After downloading the. 7z compressed file, you need to decompress and obtain the. img image file
 1. Burn the included .img to a MicroSD (>= 16GB) using your tool of choice (Rufus, Balena Etcher, dd, etc)
-      tip: https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification/issues/68
+    - tip: https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification/issues/68
 1. After completing the card swiping, there is no need for any other operation. Please insert the card directly and start up. The first startup will automatically complete the expansion of the game partition, create directory, and install script files,During this period, it will automatically restart. Please be patient and wait for the operation to complete
 1. After successfully starting the system, you can connect to the computer through a card reader and copy game files to the corresponding folder in the "ROMS" partition
 1. Use partitioning tools to hide all partitions except for the ROMS partition, so that they do not pop up like windows that need to be formatted every time
