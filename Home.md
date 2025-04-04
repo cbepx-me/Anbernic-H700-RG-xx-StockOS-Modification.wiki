@@ -107,7 +107,7 @@ Installation method
 After completing the customization, please copy the "Theme-Original2.sh", "Theme-Original2", and "Imgs" script files and two folders together to the "Roms/APPS" folder in the game partition of Card 1 or Card 2. 
 After booting up, enter "RA Games - APPS" to see the "Theme-Original2" function. After running, complete the theme installation.
 
-4 5. PORTS
+# 4. PORTS
 
 Third party ported games.
 
