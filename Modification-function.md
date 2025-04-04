@@ -108,3 +108,39 @@ Old version of stock OS might cause issues. V 1.0.3 (20240511) hs been reported 
 Any issue should be logged in the log.txt file inside the `tiny_scraper` folder. Open an issue and share its contents for help!
 
 ***
+
+## Image Browser - Quick Controls Guide
+
+### Basic Navigation
+#### Browse Files:
+
+A Button: Open a folder or view an image.
+B Button: Go back to the previous directory.
+Y Button: Switch between SD1 and SD2 storage.
+D-Pad Up/Down: Scroll through files and folders.
+L1/R1: Jump by page (skip multiple items).
+
+#### Image Viewer
+
+D-Pad Left/Right: Switch to the previous/next image.
+B Button: Return to the file browser.
+
+#### Slideshow Mode
+
+X Button: Start a slideshow of all images in the current folder.
+Slides auto-advance every 3 seconds.
+Press any button to exit slideshow mode.
+
+#### System Actions
+M Button: Exit the application.
+
+### Preview Feature
+While browsing, a thumbnail of the selected image appears on the right side of the screen.
+
+### Folder Structure
+Folders are marked with [+] (e.g., [+] Photos).
+Images are listed with their filenames (e.g., image1.png).
+
+### Note: Compatible image formats: .png, .jpg, .jpeg, .bmp.
+
+***
