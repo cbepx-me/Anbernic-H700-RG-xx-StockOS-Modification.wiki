@@ -188,3 +188,63 @@ M Button: Exit the application at any time.
 ### Note: Bezel configurations are stored in .cfg files under /mnt/mmc/anbernic/bezels/[SystemName]/.
 
 ***
+
+## Themes Manager
+
+### Basic Navigation
+
+1. Main Menu:
+
+A Button: Select "Themes" or "Bootlogo" category.
+D-Pad Up/Down: Scroll through options.
+Y Button: Open the Help Menu.
+M Button: Exit the application.
+
+### Theme Management
+
+1. Install Themes:
+
+A Button: Install the selected theme (.zip file).
+X Button: Backup current theme to SD card.
+Y Button: Restore a theme from backup.
+D-Pad Up/Down: Browse themes.
+L1/R1: Jump pages.
+
+2. Theme Requirements:
+
+Theme files must be .zip archives.
+Required folders inside the ZIP:
+
+~res1/ and res2/ (UI assets).
+
+~Optional: *.ttf fonts (for system-wide font replacement).
+
+Preview images: Include [ThemeName].png or [ThemeName].jpg for thumbnails.
+
+### Boot Logo Management
+
+1.Set Boot Logo:
+
+A Button: Apply the selected .bmp image as boot logo.
+X Button: Toggle Random Boot Logo Display (ON/OFF/AUTO).
+D-Pad Up/Down: Browse .bmp files.
+
+2.Boot Logo Requirements:
+
+Image format: .bmp (24-bit color).
+Resolution: Match your device’s screen (e.g., 640x480 for RG35xx).
+RG28xx devices: Images are auto-rotated 90° during installation.
+
+### System Actions
+B Button: Return to the previous menu.
+M Button: Exit the app at any time.
+
+### Preview Feature
+A thumbnail of the selected theme or boot logo appears on the right side of the screen.
+
+### Note:
+
+Store themes in /mnt/mmc/anbernic/themes/ and boot logos in /mnt/mmc/anbernic/bootlogo/.
+Backup files are saved to [Category]/backup/ on the SD card.
+
+***
