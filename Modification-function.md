@@ -7,7 +7,7 @@ Description
 
 Functional Description
 ***
-## SAMBA Temporary Server
+## SAMBA Temporary Server - Quick Usage Guide
 
 ### Overview
 This script automates the setup and management of a temporary Samba file-sharing server on Linux-based devices. It dynamically displays the device’s IP address and login credentials on-screen, allowing users to connect via Samba. The service can be controlled using physical input devices (e.g., buttons or controllers).
@@ -28,7 +28,7 @@ Press the configured function key (M/F).
 
 ***
 
-## SSH Temporary Server
+## SSH Temporary Server - Quick Usage Guide
 
 ### What It Does
 This script sets up a temporary SSH server on your device, displays the IP address and login details on-screen, and lets you control the service using physical inputs (e.g., buttons).
@@ -54,7 +54,7 @@ Security: Change the default password (root) using passwd.
 
 ***
 
-## Tiny Scraper
+## Tiny Scraper - Quick Usage Guide
 
 ![Platform](https://img.shields.io/badge/platform-Anbernic-orange.svg)
 
@@ -145,7 +145,7 @@ Images are listed with their filenames (e.g., image1.png).
 
 ***
 
-## Custom Bezel Manager
+## Custom Bezel Manager - Quick Usage Guide
 
 ### Basic Navigation
 
@@ -189,7 +189,7 @@ M Button: Exit the application at any time.
 
 ***
 
-## Themes Manager
+## Themes Manager - Quick Usage Guide
 
 ### Basic Navigation
 
@@ -246,5 +246,62 @@ A thumbnail of the selected theme or boot logo appears on the right side of the 
 
 Store themes in /mnt/mmc/anbernic/themes/ and boot logos in /mnt/mmc/anbernic/bootlogo/.
 Backup files are saved to [Category]/backup/ on the SD card.
+
+***
+
+## System Settings Modifier - Quick Usage Guide
+
+### Basic Navigation
+1. Main Menu:
+
+D-Pad Up/Down: Scroll through system settings categories.
+A Button: Select a category (e.g., "Network", "Display").
+L1/R1: Jump between pages of settings.
+M Button: Exit the application.
+
+2.Options Menu:
+
+D-Pad Up/Down: Scroll through available actions for a selected category.
+A Button: Execute the highlighted action (e.g., enable Wi-Fi).
+B Button: Return to the main menu.
+
+### Key Features
+1. System Configuration:
+Modify network settings, display preferences, language, etc.
+Execute predefined commands (e.g., restart services).
+
+2. Multi-Language Support:
+Automatically adapts to the device’s language setting (supports 10+ languages).
+
+3. Hardware Compatibility:
+Optimized for Anbernic devices (RG35xxH, RG28xx, RG40xx, etc.).
+
+### Operational Workflow
+1.Launch the App:
+
+2.Main Menu:
+Navigate to a category
+Press A to enter its options.
+
+3.Options Menu:
+Select an action (e.g., "Enable SSH" or "Change Language").
+Press A to confirm and execute.
+
+4. Help Menu:
+Press Y in the main menu to view contextual help.
+
+### Button Functions
+Button	Action
+A	Confirm selection / Execute command.
+B	Return to previous menu.
+L1/R1	Scroll pages quickly.
+M	Exit the application.
+
+### Error Handling
+If a command fails, an error message will display with details.
+Use B to return and retry.
+
+### Note:
+Changes may require a reboot to take effect.
 
 ***
