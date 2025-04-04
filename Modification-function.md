@@ -305,3 +305,48 @@ Use B to return and retry.
 Changes may require a reboot to take effect.
 
 ***
+
+Modify System Tools - Quick Usage Guide
+1. Overview
+The Modify System Tools is a comprehensive utility designed to manage system settings, backups, and other related operations. It offers a user - friendly menu interface to perform various tasks.
+2. Running the Program
+When you start the program, you will see a welcome message on the screen. After a short delay, the main menu will appear.
+3. Main Menu
+The main menu lists several options. You can use the directional keys to navigate through the menu items. Each menu item has a corresponding help message displayed at the bottom of the screen.
+Navigation:
+Use the up and down arrow keys (DY) to select different menu items.
+Press the A key to enter the sub - menu (options) of the selected main menu item.
+Press the M key to exit the program.
+4. Available Functions
+4.1 Backup and Restore
+Backup:
+System Settings (back:sys): Backs up system settings such as WIFI settings, menu configurations, and other system - related files. The backup file is saved as system.tar.gz in the selected storage location.
+Emulator Settings (back:emu): Backs up the settings of various emulators, including the all - in - one emulator and independent emulators. The backup file is emulator.tar.gz.
+Game Save Files (back:save): Backs up game save files, memory cards, and save states. The backup file is save.tar.gz.
+Theme Files (back:theme): Backs up system theme files. The backup file is theme.tar.gz.
+Restore:
+System Settings (restore:sys): Restores the previously backed - up system settings.
+Emulator Settings (restore:emu): Restores the emulator settings from the backup.
+Game Save Files (restore:save): Restores the game save files.
+Theme Files (restore:theme): Restores the system theme files.
+4.2 Tools
+tools:st: Opens a simple terminal. You can use it for simple debugging operations. There is no need to connect an external keyboard as the software has its own virtual keyboard. Press the M key to exit.
+tools:apps: Restores system settings to the default initial settings and reinstalls the software in 'APPS'. Note that you should back up important system data before running this function to avoid data loss.
+4.3 Random Game Launch
+random:all: Randomly launches a game from all Retroarch emulator games.
+random:favo: Randomly launches a game from your favorite games. You need to favorite games in advance, otherwise, the launch will fail.
+random:hist: Randomly launches a game from your game history. If there is no valid game information in the history, the launch will fail.
+random:add: Adds the '-Random-' flag to Retroarch - supported emulator game lists, enabling the random game function for corresponding emulators.
+random:del: Deletes the existing '-Random-' flags.
+4.4 E - book Encoding Conversion
+menu.ebook: Automatically converts files in other character encodings in the e - books on the memory card to UTF - 8 encoding to solve the problem of garbled characters in display. Before conversion, the e - book files will be automatically backed up to the location where the original files are saved with the extension '.bak'.
+5. Sub - menu (Options)
+When you enter the sub - menu of a main menu item, you can perform the following operations:
+Navigation:
+Use the up and down arrow keys (DY) to select different options.
+Press the A key to execute the selected option.
+Press the B key to return to the main menu.
+If applicable, press the Y key to switch the storage location between TF1 and TF2.
+After executing an option, the program will display the execution status (success or error) and relevant information on the screen. If the operation is successful, a success message will be shown; otherwise, an error message will be displayed.
+
+***
