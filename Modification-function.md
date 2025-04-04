@@ -26,28 +26,30 @@ Default credentials: User: root, Password: root.
 To Exit:
 Press the configured function key (M/F).
 
-SSH Temporary Server Script - Quick Guide
+***
 
-What It Does
+## SSH Temporary Server
+
+### What It Does
 This script sets up a temporary SSH server on your device, displays the IP address and login details on-screen, and lets you control the service using physical inputs (e.g., buttons).
 
-How to Use
-Run the Script:
+### How to Use
+1.Run the Script:
 Go to 'APP Center', find 'APPS', and run the 'Temporary_SSH_Server'.
 Start SSH if inactive.
 
-Show a full-screen image with the device’s IP, port (22), and credentials (User: root, Pass: root).
+2.Show a full-screen image with the device’s IP, port (22), and credentials (User: root, Pass: root).
 
-Connect via SSH:
+3.Connect via SSH:
 Use the displayed IP and port to access your device:
 ssh root@[IP_ADDRESS]
 
-Exit the Service:
+4.Exit the Service:
 Press the configured function key (M/F button).
 
 The script stops SSH (if global.ssh=0 is set) and closes the display.
 
-Notes
+### Notes
 Security: Change the default password (root) using passwd.
 
 ***
