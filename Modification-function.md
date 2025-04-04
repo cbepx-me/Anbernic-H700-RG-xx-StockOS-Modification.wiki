@@ -144,3 +144,47 @@ Images are listed with their filenames (e.g., image1.png).
 ### Note: Compatible image formats: .png, .jpg, .jpeg, .bmp.
 
 ***
+
+## Custom Bezel Manager
+
+### Basic Navigation
+
+#### Main Menu:
+
+A Button: Select a console/system to configure.
+D-Pad Up/Down: Scroll through available systems.
+Y Button: Open the Help Menu.
+M Button: Exit the application.
+
+#### Help Menu:
+
+B Button: Return to the main menu.
+
+### Bezel Configuration
+
+#### Select a System:
+
+Use the D-Pad to highlight a system (e.g., "PS" or "GBA").
+Press A to enter its configuration menu.
+
+#### Bezel Selection:
+
+D-Pad Up/Down: Scroll through available bezel config files.
+A Button: Apply the selected bezel configuration.
+X Button: Reset the bezel to default settings.
+B Button: Return to the main menu.
+
+#### Preview:
+
+A thumbnail of the selected bezel image appears on the right side of the screen.
+
+#### Advanced Controls
+L1/R1: Jump between pages of bezel configurations.
+L2/R2: Fast-scroll through long lists (jump 100 items).
+
+#### System Actions
+M Button: Exit the application at any time.
+
+### Note: Bezel configurations are stored in .cfg files under /mnt/mmc/anbernic/bezels/[SystemName]/.
+
+***
