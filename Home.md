@@ -45,30 +45,14 @@ Usage
 1. Follow the prompts to complete the system upgrade
 1. The first restart may take a longer time, please be patient and wait
 
-# 3. Theme_Customization_Tool
+# 3. Stock OS theme folder description
 
-function
+path:
 
-* This template provides the necessary material resources for customized themes
-* Can serve as a template for customized themes
-* Can be used to restore the official default theme
-
-Customized methods
+/mnt/vendor/res1 and /mnt/vendor/res2
 
 File and folder description
 
-`Theme-Original2.sh` - Theme installation script
-
-This file is the theme installation script, which is used to install the theme.
-Important reminder: To ensure successful installation of the theme, the content of the file should not be changed. 
-The file name can be changed freely, but it must be consistent with the theme resource folder name! Stay consistent! Stay consistent!
-For example, the theme installation script file name is "Theme-ABC. sh", and the theme resource folder name is "Theme-ABC" (pay attention to capitalization).
-
-`Theme-Original2` - Theme Resource Folder
-
-Contains all resource files corresponding to the theme, and the folder name can be modified freely, but it must be consistent with the theme installation script file name! Stay consistent! Stay consistent!
-
-Internal folder description
 
 `res1` - The theme resource folder of the old version system UI
 
@@ -123,15 +107,7 @@ Installation method
 After completing the customization, please copy the "Theme-Original2.sh", "Theme-Original2", and "Imgs" script files and two folders together to the "Roms/APPS" folder in the game partition of Card 1 or Card 2. 
 After booting up, enter "RA Games - APPS" to see the "Theme-Original2" function. After running, complete the theme installation.
 
-# 4. Custom themes
-
-The themes comes from the internet. Please let me know if there is any infringement.
-
-1. Download the compressed file and extract it to obtain the APPS folder
-1. Unplug the TF 1 or TF 2 and insert it into the computer. Copy the entire APPS folder into the Roms folder of TF 1 or TF 2.
-1. Insert the TF and start it up. In the RA game, select APPS and find various themes to run.
-
-# 5. PORTS
+4 5. PORTS
 
 Third party ported games.
 
