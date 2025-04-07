@@ -354,3 +354,71 @@ If applicable, press the Y key to switch the storage location between TF1 and TF
 After executing an option, the program will display the execution status (success or error) and relevant information on the screen. If the operation is successful, a success message will be shown; otherwise, an error message will be displayed.
 
 ***
+
+## Clock : Multi-Function Clock Application
+﻿
+### Overview
+This application is designed for Retro Handheld devices (e.g., RG35xx, RG40xx series) and provides three core functions:
+1. Clock: Displays the current time and date.
+2. Timer: Counts down from a set duration and triggers an alarm (sound or vibration).
+3. Stopwatch: Measures elapsed time with start/stop/reset controls.
+﻿
+### Key Features & Usage
+1. Main Menu Navigation
+
+Access Functions:
+
+Use DY (Up/Down keys) to highlight options (CLOCK, TIMER, STOPWATCH).
+Press A to select the highlighted function.
+Press M/F (Menu/Exit) to return to the main menu or exit the app.
+
+2. Clock Mode
+
+Functionality:
+
+Displays the current date (YYYY-MM-DD) and time (HH:MM:SS) in real-time.
+
+Controls:
+Slide Key (any input) to return to the main menu.
+
+3. Timer Mode
+
+Setup:
+
+Use DX (Left/Right) to switch between setting Hours, Minutes, Seconds, and Alarm Type (Sound/Vibrate).
+Use DY (Up/Down) to adjust values.
+Press START to begin the countdown.
+During Countdown:
+The timer displays remaining time (HH:MM:SS).
+Slide Key to cancel and return to the main menu.
+
+Alarm:
+
+When the timer ends, the device vibrates or plays a sound based on your selection.
+
+4. Stopwatch Mode
+
+Controls:
+
+START: Start or pause the stopwatch.
+SELECT: Reset the stopwatch to 00:00:00.
+M/F: Exit to the main menu.
+
+Display:
+Shows elapsed time (HH:MM:SS) and milliseconds.
+﻿
+### Button Mapping
+
+Key Function
+
+DY Navigate Up/Down or adjust values.
+DX Navigate Left/Right or switch settings.
+A Confirm selection.
+START Start/Stop (Timer/Stopwatch).
+SELECT Reset Stopwatch.
+M/F Exit to menu or close the app.
+﻿
+### Exit App: 
+Hold M/F in the main menu to close the application.
+
+***
